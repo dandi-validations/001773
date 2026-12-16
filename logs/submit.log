@@ -1,0 +1,215 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-16T02:43:35+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-16T02:43:35+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001773 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001773 --output ./derivatives bash './code/run.sh' '.' '001773' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001773/draft/dandiset.yaml?versionId=cFh4cjwgIDCu.SFFJPEsynd0ASh7WWMN'"...
+2026-12-16T02:43:35+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001773 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig3CandE5_dbs_IF_CC1_MCC_CB_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig3F_dbs_EMgratio_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig2B_dbs_FA_CB_part_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig2A_dbs_FA_wholetract_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/README.md (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig4 Fujimoto_NatNeuro_2026_FCmatrix.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig6C_dbs_IF_CC1_mkD_MCC_CB_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig6A_dbs_FA_wholetract_mkD_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig5BCandE9_dbs_FC_25norm_mkNT_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig6B_dbs_FA_CB_part_mkD_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig6DandE10Ddbs_FC_25norm_mkD_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/FigE4A_dbs_fine_grained_FA_CB_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/FigE1_dbs_behavior_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/FigE4C_dbs_fine_grained_FA_FM_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/FigE4B_dbs_fine_grained_FA_UF_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/FigE6A_dbs_IF_CC1_dACC_CB_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/FigE6B_dbs_IF_CC1_UF_FMoverlap_analysisscript_a.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/CC1_MCC_CB_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/CC1_UF-FMoverlap_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/CC1_dACC_CB_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_CB_L_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/CC1_mkD_MCC_CB_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_CB_R_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_CB_L_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_CB_R_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_FM_L_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_FM_L_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_FM_R_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_FM_R_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_SCC_CB_L_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_SCC_CB_L_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_SCC_CB_R_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFinf_L_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_SCC_CB_R_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFinf_L_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFinf_R_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFinf_R_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFsup_L_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFsup_L_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFsup_R_mkT.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FA_UFsup_R_mkN.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/FC_ROI_label.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_EMgratio_MCC_CB_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/Source Data FC matrix.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_FA_CB_subpart_mkD_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_FA_CB_subpart_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_FA_wholetract_mkD_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_FA_wholetract_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_FC25norm_mkD_concatenated_all_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_behavior_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/source_data/dbs_FC25norm_mkNT_concatenated_all_data_a.xlsx (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig4andE10C_Fujimoto_NatNeuro_2026_FCmatrix.m (file) [registered URL]
+fromkey(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001773/code/Fig6DandE10D_dbs_FC_25norm_mkD_analysisscript_a.m (file) [registered URL]
+action summary:
+  fromkey (ok: 54)
+Registered 54 of 54 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001773 (--missing-file-content=stream, -J 8) ===
+2026-12-16 02:43:42,305 [    INFO] Validating 54 files
+2026-12-16 02:43:42,564 [ WARNING] No BIDS reference root provided.
+2026-12-16 02:43:42,564 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-16 02:43:42,598 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-16 02:43:42,599 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-16 02:43:43,311 [    INFO] [1/54] README.md: OK
+2026-12-16 02:43:43,371 [    INFO] [2/54] dataset_description.json: 16 issues
+2026-12-16 02:43:43,442 [    INFO] [3/54] code/FigE4C_dbs_fine_grained_FA_FM_a.m: OK
+2026-12-16 02:43:43,511 [    INFO] [4/54] code/Fig3F_dbs_EMgratio_analysisscript_a.m: OK
+2026-12-16 02:43:43,579 [    INFO] [5/54] code/FigE6B_dbs_IF_CC1_UF_FMoverlap_analysisscript_a.m: OK
+2026-12-16 02:43:43,647 [    INFO] [6/54] code/FigE6A_dbs_IF_CC1_dACC_CB_analysisscript_a.m: OK
+2026-12-16 02:43:43,713 [    INFO] [7/54] code/Fig4andE10C_Fujimoto_NatNeuro_2026_FCmatrix.m: OK
+2026-12-16 02:43:43,780 [    INFO] [8/54] code/Fig6DandE10Ddbs_FC_25norm_mkD_analysisscript_a.m: OK
+2026-12-16 02:43:43,847 [    INFO] [9/54] code/Fig6B_dbs_FA_CB_part_mkD_analysisscript_a.m: OK
+2026-12-16 02:43:43,917 [    INFO] [10/54] code/Fig3CandE5_dbs_IF_CC1_MCC_CB_analysisscript_a.m: OK
+2026-12-16 02:43:43,989 [    INFO] [11/54] code/Fig2A_dbs_FA_wholetract_analysisscript_a.m: OK
+2026-12-16 02:43:44,059 [    INFO] [12/54] code/Fig6A_dbs_FA_wholetract_mkD_analysisscript_a.m: OK
+2026-12-16 02:43:44,130 [    INFO] [13/54] code/Fig5BCandE9_dbs_FC_25norm_mkNT_analysisscript_a.m: OK
+2026-12-16 02:43:44,198 [    INFO] [14/54] code/FigE1_dbs_behavior_analysisscript_a.m: OK
+2026-12-16 02:43:44,268 [    INFO] [15/54] code/Fig6DandE10D_dbs_FC_25norm_mkD_analysisscript_a.m: OK
+2026-12-16 02:43:44,335 [    INFO] [16/54] code/FigE4A_dbs_fine_grained_FA_CB_a.m: OK
+2026-12-16 02:43:44,401 [    INFO] [17/54] code/Fig6C_dbs_IF_CC1_mkD_MCC_CB_analysisscript_a.m: OK
+2026-12-16 02:43:44,468 [    INFO] [18/54] code/Fig4 Fujimoto_NatNeuro_2026_FCmatrix.m: OK
+2026-12-16 02:43:44,535 [    INFO] [19/54] code/Fig2B_dbs_FA_CB_part_analysisscript_a.m: OK
+2026-12-16 02:43:44,606 [    INFO] [20/54] code/FigE4B_dbs_fine_grained_FA_UF_a.m: OK
+2026-12-16 02:43:44,677 [    INFO] [21/54] source_data/FA_UFinf_L_mkN.xlsx: OK
+2026-12-16 02:43:44,744 [    INFO] [22/54] source_data/FA_FM_L_mkT.xlsx: OK
+2026-12-16 02:43:44,811 [    INFO] [23/54] source_data/FA_SCC_CB_L_mkT.xlsx: OK
+2026-12-16 02:43:44,878 [    INFO] [24/54] source_data/dbs_FA_wholetract_mkD_data_a.xlsx: OK
+2026-12-16 02:43:44,948 [    INFO] [25/54] source_data/FA_FM_L_mkN.xlsx: OK
+2026-12-16 02:43:45,015 [    INFO] [26/54] source_data/FA_UFinf_R_mkT.xlsx: OK
+2026-12-16 02:43:45,080 [    INFO] [27/54] source_data/FC_ROI_label.xlsx: OK
+2026-12-16 02:43:45,145 [    INFO] [28/54] source_data/Source Data FC matrix.xlsx: OK
+2026-12-16 02:43:45,212 [    INFO] [29/54] source_data/FA_CB_R_mkT.xlsx: OK
+2026-12-16 02:43:45,281 [    INFO] [30/54] source_data/dbs_FC25norm_mkNT_concatenated_all_data_a.xlsx: OK
+2026-12-16 02:43:45,347 [    INFO] [31/54] source_data/dbs_FA_CB_subpart_mkD_data_a.xlsx: OK
+2026-12-16 02:43:45,414 [    INFO] [32/54] source_data/dbs_FA_CB_subpart_data_a.xlsx: OK
+2026-12-16 02:43:45,481 [    INFO] [33/54] source_data/dbs_behavior_data_a.xlsx: OK
+2026-12-16 02:43:45,552 [    INFO] [34/54] source_data/FA_UFsup_L_mkT.xlsx: OK
+2026-12-16 02:43:45,621 [    INFO] [35/54] source_data/FA_FM_R_mkN.xlsx: OK
+2026-12-16 02:43:45,688 [    INFO] [36/54] source_data/CC1_UF-FMoverlap_data_a.xlsx: OK
+2026-12-16 02:43:45,758 [    INFO] [37/54] source_data/FA_CB_L_mkN.xlsx: OK
+2026-12-16 02:43:45,829 [    INFO] [38/54] source_data/FA_UFsup_L_mkN.xlsx: OK
+2026-12-16 02:43:45,900 [    INFO] [39/54] source_data/CC1_dACC_CB_data_a.xlsx: OK
+2026-12-16 02:43:45,972 [    INFO] [40/54] source_data/FA_SCC_CB_R_mkN.xlsx: OK
+2026-12-16 02:43:46,041 [    INFO] [41/54] source_data/FA_SCC_CB_L_mkN.xlsx: OK
+2026-12-16 02:43:46,111 [    INFO] [42/54] source_data/FA_UFsup_R_mkT.xlsx: OK
+2026-12-16 02:43:46,186 [    INFO] [43/54] source_data/FA_SCC_CB_R_mkT.xlsx: OK
+2026-12-16 02:43:46,255 [    INFO] [44/54] source_data/FA_FM_R_mkT.xlsx: OK
+2026-12-16 02:43:46,327 [    INFO] [45/54] source_data/FA_UFinf_R_mkN.xlsx: OK
+2026-12-16 02:43:46,395 [    INFO] [46/54] source_data/dbs_FC25norm_mkD_concatenated_all_data_a.xlsx: OK
+2026-12-16 02:43:46,463 [    INFO] [47/54] source_data/FA_CB_L_mkT.xlsx: OK
+2026-12-16 02:43:46,532 [    INFO] [48/54] source_data/dbs_FA_wholetract_data_a.xlsx: OK
+2026-12-16 02:43:46,600 [    INFO] [49/54] source_data/FA_UFinf_L_mkT.xlsx: OK
+2026-12-16 02:43:46,667 [    INFO] [50/54] source_data/CC1_MCC_CB_data_a.xlsx: OK
+2026-12-16 02:43:46,735 [    INFO] [51/54] source_data/FA_CB_R_mkN.xlsx: OK
+2026-12-16 02:43:46,801 [    INFO] [52/54] source_data/dbs_EMgratio_MCC_CB_data_a.xlsx: OK
+2026-12-16 02:43:46,870 [    INFO] [53/54] source_data/FA_UFsup_R_mkN.xlsx: OK
+2026-12-16 02:43:46,938 [    INFO] [54/54] source_data/CC1_mkD_MCC_CB_data_a.xlsx: OK
+2026-12-16 02:43:46,939 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 70
+By severity:
+  ERROR: 6
+  HINT: 10
+  INFO: 54
+By validator:
+  dandi: 55
+  bids-validator-deno: 15
+By standard:
+  DANDI-LAYOUT: 55
+  BIDS: 15
+2026-12-16 02:43:46,940 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.43.40Z-4399.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-16 02:43:47,830 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.43.47Z-6900.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001773/001773/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001773/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-16T02:43:51+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001773 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001773 --output ./derivatives bash './code/run.sh' '.' '001773' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001773/draft/dandiset.yaml?versionId=cFh4cjwgIDCu.SFFJPEsynd0ASh7WWMN'
+Log files location: ./logs/duct_
+Wall Clock Time: 15.884 sec
+Memory Peak Usage (RSS): 623.5 MB
+Memory Average Usage (RSS): 243.9 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 72.6 GB
+Memory Peak Percentage: 3.50%
+Memory Average Percentage: 1.21%
+CPU Peak Usage: 435.10%
+Average CPU Usage: 105.45%
+
